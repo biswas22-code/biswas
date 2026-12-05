@@ -1,79 +1,75 @@
-<!-- This is the markdown template for the final project of the Building AI course, 
-created by Reaktor Innovations and University of Helsinki. 
-Copy the template, paste it to your GitHub README and edit! -->
 
-#Painting With AI
+# AI-Based Predictive Maintenance for Industrial Motors
 
-Final project for the Building AI course
+Final project for the Building AI course.
 
 ## Summary
 
-Describe briefly in 2-3 sentences what your project is about. About 250 characters is a nice length! 
-
+This project uses artificial intelligence and machine learning to identify abnormal operating conditions in industrial electric motors by analyzing temperature, vibration, and electrical current.
 
 ## Background
 
-Which problems does your idea solve? How common or frequent is this problem? What is your personal motivation? Why is this topic important or interesting?
+Electric motors are widely used in industrial automation and manufacturing. Unexpected motor failures can cause production delays, expensive repairs, and safety problems.
 
-This is how you make a list, if you need one:
-* problem 1
-* problem 2
-* etc.
+This project aims to address the following problems:
 
+* Unexpected motor failures
+* Expensive maintenance and repair costs
+* Unplanned production downtime
+* Inefficient maintenance schedules
+
+My motivation comes from my interest in automation and electrical engineering.
 
 ## How is it used?
 
-Describe the process of using the solution. In what kind situations is the solution needed (environment, time, etc.)? Who are the users, what kinds of needs should be taken into account?
+Sensors collect temperature, vibration, and electrical current measurements from industrial motors.
 
-Images will make your README look nice!
-Once you upload an image to your repository, you can link link to it like this (replace the URL with file path, if you've uploaded an image to Github.)
-![Cat](https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg)
+A machine learning model analyzes the measurements and classifies the motor condition as normal or abnormal. If abnormal behavior is detected, the system recommends an inspection.
 
-If you need to resize images, you have to use an HTML tag, like this:
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg" width="300">
-
-This is how you create code examples:
-```
-def main():
-   countries = ['Denmark', 'Finland', 'Iceland', 'Norway', 'Sweden']
-   pop = [5615000, 5439000, 324000, 5080000, 9609000]   # not actually needed in this exercise...
-   fishers = [1891, 2652, 3800, 11611, 1757]
-
-   totPop = sum(pop)
-   totFish = sum(fishers)
-
-   # write your solution here
-
-   for i in range(len(countries)):
-      print("%s %.2f%%" % (countries[i], 100.0))    # current just prints 100%
-
-main()
-```
-
+The intended users are maintenance technicians, automation engineers, and manufacturing companies.
 
 ## Data sources and AI methods
-Where does your data come from? Do you collect it yourself or do you use data collected by someone else?
-If you need to use links, here's an example:
-[Twitter API](https://developer.twitter.com/en/docs)
 
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+The project uses simulated motor sensor data for demonstration purposes.
+
+The input variables are:
+
+* Motor temperature in degrees Celsius
+* Vibration in mm/s
+* Electrical current in amperes
+
+The proposed AI method is supervised machine learning using a Random Forest classifier.
+
+Python and the scikit-learn library can be used to train and evaluate the model.
 
 ## Challenges
 
-What does your project _not_ solve? Which limitations and ethical considerations should be taken into account when deploying a solution like this?
+The system cannot guarantee that every motor failure will be detected.
+
+Potential challenges include:
+
+* Limited availability of real industrial training data
+* Incorrect predictions and false alarms
+* Sensor measurement errors
+* Data security and privacy
+* Differences between motor types and operating conditions
+
+Human supervision remains necessary. The AI system should not replace certified industrial safety systems.
 
 ## What next?
 
-How could your project grow and become something even more? What kind of skills, what kind of assistance would you  need to move on? 
+In the future, this project could be developed by:
 
+* Collecting real industrial motor sensor data
+* Connecting the system to PLC and SCADA systems
+* Developing a real-time monitoring dashboard
+* Sending automatic maintenance notifications
+* Improving prediction accuracy using additional training data
 
 ## Acknowledgments
 
-* list here the sources of inspiration 
-* do not use code, images, data etc. from others without permission
-* when you have permission to use other people's materials, always mention the original creator and the open source / Creative Commons licence they've used
-  <br>For example: [Sleeping Cat on Her Back by Umberto Salvagnin](https://commons.wikimedia.org/wiki/File:Sleeping_cat_on_her_back.jpg#filelinks) / [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-* etc
+* Building AI course by the University of Helsinki and Reaktor
+* Python and scikit-learn
+* ChatGPT was used to assist with project planning, documentation, and machine learning code development.
+
+The project is an educational demonstration and has not been validated on real industrial equipment.
